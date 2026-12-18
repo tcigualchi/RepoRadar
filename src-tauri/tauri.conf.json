@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "RepoRadar",
+  "version": "1.0.0",
+  "identifier": "dev.reporadar.desktop",
+  "build": {"beforeDevCommand":"npm run dev","devUrl":"http://127.0.0.1:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+  "app": {"windows":[{"title":"RepoRadar · Local AI Code Intelligence","width":1320,"height":900,"minWidth":900,"minHeight":650,"center":true}],"security":{"csp":"default-src 'self' asset: http://asset.localhost http://127.0.0.1:1420 http://127.0.0.1:*/; img-src 'self' asset: data: https:; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; connect-src ipc: http://ipc.localhost http://127.0.0.1:* https://api.github.com https://sourcegraph.com https://ollama.com; script-src 'self'"}},
+  "bundle": {"active":true,"targets":["nsis","msi","deb","rpm","appimage","dmg"],"icon":["icons/32x32.png","icons/128x128.png","icons/128x128@2x.png","icons/icon.icns","icons/icon.ico"],"externalBin":["binaries/reporadar-backend"],"category":"DeveloperTool","shortDescription":"Local AI powered code intelligence for GitHub repositories","longDescription":"RepoRadar analyzes public GitHub repositories using local AI models powered by Ollama.","windows":{"nsis":{"displayLanguageSelector":false}},"linux":{"deb":{"depends":["libwebkit2gtk-4.1-0","libgtk-3-0"]},"rpm":{"depends":["webkit2gtk4.1","gtk3"]}},"macOS":{"minimumSystemVersion":"14.0"}}
+}

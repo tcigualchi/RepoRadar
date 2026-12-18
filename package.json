@@ -1,0 +1,21 @@
+{
+  "name": "reporadar-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "format": "prettier --write \"static/*.js\" \"static/*.html\" \"scripts/*.js\" vite.config.js package.json README.md",
+    "build:windows": "tauri build --bundles nsis && node scripts/stage_windows_installer.js",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.0",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.0"
+  }
+}
