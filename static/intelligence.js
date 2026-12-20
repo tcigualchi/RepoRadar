@@ -93,8 +93,11 @@ function exportReview(data) {
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
   link.download = `reporadar-${(repo.name || "review").replace(/[^a-z0-9_-]+/gi, "-")}.md`;
+  link.hidden = true;
+  document.body.append(link);
   link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 60_000);
 }
 
 function showCodeIntelligence(data) {
