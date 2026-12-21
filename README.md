@@ -1,3 +1,25 @@
+## ⚠️ Aviso de Segurança | Security Notice
+
+### 🇧🇷 Português
+
+O Windows Defender e alguns antivírus, especialmente o **Kaspersky**, podem identificar o instalador (`Setup.exe`) como uma possível ameaça ou vírus.
+
+Isso pode ocorrer porque o instalador ainda não possui um certificado de assinatura digital (Code Signing Certificate) reconhecido. Por esse motivo, alguns sistemas de segurança podem classificá-lo como desconhecido ou potencialmente suspeito.
+
+**Importante:** Esse alerta pode estar relacionado à ausência de certificação digital, e não necessariamente à presença de código malicioso. No entanto, essa explicação não garante, por si só, que o arquivo seja seguro.
+
+Estou ciente desse comportamento e pretendo buscar uma solução para obter uma assinatura digital reconhecida nas próximas versões do projeto.
+
+### 🇺🇸 English
+
+Windows Defender and some antivirus software, especially **Kaspersky**, may flag the installer (`Setup.exe`) as a potential threat or virus.
+
+This may happen because the installer does not currently have a recognized digital code-signing certificate. As a result, some security systems may classify it as unknown or potentially suspicious.
+
+**Important:** This warning may be related to the lack of a digital certificate and does not necessarily indicate the presence of malicious code. However, this explanation alone does not guarantee that the file is safe.
+
+I am aware of this behavior and intend to look into obtaining a recognized digital signature for future releases.
+
 # RepoRadar
 
 **See what is happening inside any public GitHub repository, with a local AI assessment.**
